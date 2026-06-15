@@ -266,7 +266,7 @@ def on_wake_word_detected():
     speech_text = listen_and_transcribe(timeout=4, phrase_time_limit=8)
     
     if speech_text:
-        # Run standard query process
+        #standard query process
         if main_loop:
             asyncio.run_coroutine_threadsafe(
                 process_user_query(speech_text, client_id="voice"),
